@@ -1,0 +1,7 @@
+# Optional: copy to terraform.tfvars (gitignored) to override defaults.
+# Default cross_acc_1_aws_profile = "prod" in variables.tf
+# cross_acc_1_aws_profile = "my-prod-profile"
+# cross_acc_1_shared_aws_profile = "shared"
+# cross_acc_1_root_domain = "casey.click"
+# cross_acc_1_subdomain = "prod"
+# cross_acc_1_app_image_tag = "latest"

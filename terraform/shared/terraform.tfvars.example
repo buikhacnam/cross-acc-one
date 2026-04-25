@@ -1,0 +1,11 @@
+# Optional: copy to terraform.tfvars (gitignored) to override defaults.
+# Default cross_acc_1_aws_profile = "shared" in variables.tf
+# cross_acc_1_aws_profile = "my-shared-profile"
+
+# The hosted zone is created automatically as casey.click.
+# After terraform apply, update the name servers at Namecheap to match
+# the output route53_zone_name_servers.
+
+# After dev/prod first apply, step 4 passes ARNs via -var; you can persist them here if you want.
+# cross_acc_1_dev_task_execution_role_arn  = "arn:aws:iam::..."
+# cross_acc_1_prod_task_execution_role_arn = "arn:aws:iam::..."
